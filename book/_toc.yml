@@ -1,0 +1,13 @@
+format: jb-book
+root: index
+parts:
+  - caption: "Phần (a) - Dữ liệu bảng (Adult)"
+    chapters:
+      - file: 01_EDA_tabular
+      - file: 02_preprocessing_tabular
+  - caption: "Phần (b) - Dữ liệu văn bản (IMDB)"
+    chapters:
+      - file: 06_text_preprocessing
+  - caption: "Báo cáo"
+    chapters:
+      - file: report

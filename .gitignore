@@ -1,0 +1,17 @@
+# Moi truong ao
+.venv/
+venv/
+
+# Build cua book
+book/_build/
+_build/
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+
+# Du lieu: KHONG push du lieu tho len repo (de bai yeu cau)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep

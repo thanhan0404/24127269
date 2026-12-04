@@ -1,0 +1,21 @@
+title: "Đồ án Tiền xử lý dữ liệu"
+author: "Nguyễn Lê Thanh An - 24127269"
+copyright: "2026"
+
+# Notebook đã được chạy sẵn trên máy và commit kèm output,
+# nên khi build không chạy lại code (nhanh và không lỗi do thiếu thư viện).
+execute:
+  execute_notebooks: "off"
+
+repository:
+  url: https://github.com/thanhan0404/24127269
+  path_to_book: book
+  branch: main
+
+html:
+  use_repository_button: true
+  use_issues_button: false
+
+exclude_patterns:
+  - "_build"
+  - "**.ipynb_checkpoints"

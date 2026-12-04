@@ -1,0 +1,28 @@
+# Ban dau chua ghi version. O Buoc 7 se chay `pip freeze > requirements.txt`
+# de ghi lai version chinh xac (de bai yeu cau).
+
+# Build book va chay notebook
+jupyter-book<2
+jupyterlab
+ipykernel
+
+# Phan tich chung
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+statsmodels
+scikit-learn
+
+# Phan (a) - du lieu bang
+missingno
+imbalanced-learn
+
+# Phan (b) - van ban
+datasets
+nltk
+wordcloud
+tokenizers
+gensim
+# sentence-transformers   # [Nang cao] - bo comment o Buoc 5 neu con thoi gian (cai kha nang)
